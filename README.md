@@ -79,7 +79,7 @@ Estudante de Desenvolvimento de Sistemas no **IFAL – Campus Maceió** 🎓, fo
 | Projeto | Descrição | Status |
 |---|---|---|
 | [**ToDo Niel**](https://todo-niel.vercel.app/) | Aplicação robusta de To-Do list com suporte à organização por grupos e tarefas avançadas | 🛠️ Em desenvolvimento |
-| [**Arduino Connector**](https://arduino-jnsb.vercel.app/) | Projeto de integração e controle via web com Arduino | 🛠️ Em desenvolvimento |
+| [**Arduino Connector**](https://arduino-connector.vercel.app/) | Projeto de integração e controle via web com Arduino | 🛠️ Em desenvolvimento |
 
 ---
 
