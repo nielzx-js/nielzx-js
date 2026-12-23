@@ -77,7 +77,7 @@ Estudante de Desenvolvimento de Sistemas no **IFAL – Campus Maceió** 🎓, fo
 
 | Projeto | Descrição | Status |
 |---|---|---|
-| [**Sistema de tarefas**](https://todo-niel.vercel.app/) | Aplicação robusta de To-Do list com suporte à organização por grupos e tarefas avançadas | 🛠️ Em desenvolvimento |
+| [**Sistema de tarefas**](https://github.com/nielzx-js/sistema_tarefas) | Aplicação robusta de To-Do list com suporte à organização por grupos e tarefas avançadas | 🛠️ Em desenvolvimento |
 
 
 ---
