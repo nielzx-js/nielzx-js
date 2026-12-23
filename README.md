@@ -66,11 +66,9 @@ Estudante de Desenvolvimento de Sistemas no **IFAL – Campus Maceió** 🎓, fo
 | Projeto | Descrição | Status |
 |---|---|---|
 | [**Movesalut**](https://movesalut.com) | Site para clientes da área de fisioterapia e fitness | ✅ Publicado oficialmente |
-| [**Morfosintaxe**](https://morfosintaxe.vercel.app/) | App pessoal colaborativo para comunicação rápida via emojis | ✅ No ar |
 | **App Conexão Egressos** | Aplicativo mobile para conectar egressos | 🧪 Em fase de teste |
 | [**Blacklog**](https://blacklog-nine.vercel.app/jogos) | Lista de jogos com plataforma, status (quero jogar / jogando / zerado) e nota | ✅ No ar |
 | [**Projeto Móvel**](https://projetomovel.vercel.app/) | CRUD de usuários com deploy na Vercel + Neon | ✅ No ar |
-| [**Gerenciador de chamados**](https://sistemagerenciadordechamados-jnsb.vercel.app/) | Gerenciador de chamados de manutenção | ✅ No ar |
 | [**Templates de autenticação**](https://github.com/nielzx-js/templates) | 3 opções de telas de login, cadastro e verificação | ✅ Disponível |
 
 ---
@@ -80,7 +78,7 @@ Estudante de Desenvolvimento de Sistemas no **IFAL – Campus Maceió** 🎓, fo
 | Projeto | Descrição | Status |
 |---|---|---|
 | [**ToDo Niel**](https://todo-niel.vercel.app/) | Aplicação robusta de To-Do list com suporte à organização por grupos e tarefas avançadas | 🛠️ Em desenvolvimento |
-| [**Arduino Connector**](https://arduino-connector.vercel.app/) | Projeto de integração e controle via web com Arduino | 🛠️ Em desenvolvimento |
+
 
 ---
 
